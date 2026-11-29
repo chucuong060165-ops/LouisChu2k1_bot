@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1795939200000,
-  "BTCUSDT_nen": 1795939200000,
+  "ETHUSDT_nen": 1795940100000,
+  "BTCUSDT_nen": 1795940100000,
   "ETHUSDT_fake": 1795902300000,
   "BTCUSDT_fake": 1795886100000,
   "BTCUSDT_SHORT": 1795887900000,
@@ -839,15 +839,17 @@
    "huong": "SHORT",
    "gia_vao": 59405.18,
    "kl": 0.0041,
-   "sl": 60005.18,
+   "sl": 59405.18,
    "sl_goc": 60005.18,
    "tp1": 58805.18,
    "tp2": 58205.18,
-   "da_tp1": false,
-   "con_lai": 1.0,
-   "lai_lo": 0.0,
-   "phi": 0.12178061900000002,
-   "dien_bien": [],
+   "da_tp1": true,
+   "con_lai": 0.5,
+   "lai_lo": 1.2300000000000002,
+   "phi": 0.18205592850000002,
+   "dien_bien": [
+    "TP1"
+   ],
    "coin": "BTCUSDT",
    "vao_luc": "2026-11-29 01:00",
    "khung_gio": "Cuối tuần (thanh khoản mỏng)",
@@ -857,8 +859,9 @@
    "canh_bao": "Quét thanh khoản trên kháng cự 59435.16 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Thủng 59435.16 nhưng volume chỉ 0.7×TB: phá vỡ yếu, dễ fake — chờ retest | Đang trong khung giờ hay fake: Cuối tuần (thanh khoản mỏng) — chờ thêm 1 nến M15 xác nhận hoặc giảm nửa khối lượng",
    "id": 36,
    "t_vao": 1795888800000,
-   "t_kiem_tra": 1795940100000,
-   "da_vao": ""
+   "t_kiem_tra": 1795941000000,
+   "da_vao": "",
+   "da_bao_tp1": true
   }
  ],
  "offset": 21296838,
