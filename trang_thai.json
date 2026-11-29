@@ -16,15 +16,19 @@
  "da_chao": true,
  "lich_tin": [
   [
-   "2026-11-25 20:30",
-   "Core PCE Price Index m/m"
+   "2026-12-04 20:30",
+   "Average Hourly Earnings m/m"
   ],
   [
-   "2026-11-25 20:30",
-   "Prelim GDP q/q"
+   "2026-12-04 20:30",
+   "Non-Farm Employment Change"
+  ],
+  [
+   "2026-12-04 20:30",
+   "Unemployment Rate"
   ]
  ],
- "lich_tin_luc": "2026-11-29T11:42:17.985780+07:00",
+ "lich_tin_luc": "2026-11-29T17:42:19.204538+07:00",
  "da_nhac": {
   "24|2026-11-25 20:30|Core PCE Price Index m/m": "2026-11-24T20:30:57.975766+07:00",
   "24|2026-11-25 20:30|Prelim GDP q/q": "2026-11-24T20:30:57.975766+07:00",
