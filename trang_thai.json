@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 2,
  "da_bao": {
-  "ETHUSDT_nen": 1796068800000,
-  "BTCUSDT_nen": 1796068800000,
+  "ETHUSDT_nen": 1796069700000,
+  "BTCUSDT_nen": 1796069700000,
   "ETHUSDT_fake": 1796064300000,
   "BTCUSDT_fake": 1796066100000,
   "BTCUSDT_SHORT": 1796068800000,
@@ -861,7 +861,7 @@
    "canh_bao": "",
    "id": 40,
    "t_vao": 1796069700000,
-   "t_kiem_tra": 1796069700000,
+   "t_kiem_tra": 1796070600000,
    "da_vao": ""
   }
  ],
