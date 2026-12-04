@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796358600000,
-  "BTCUSDT_nen": 1796358600000,
+  "ETHUSDT_nen": 1796359500000,
+  "BTCUSDT_nen": 1796359500000,
   "ETHUSDT_fake": 1796347800000,
   "BTCUSDT_fake": 1796247900000,
   "BTCUSDT_SHORT": 1796275800000,
@@ -844,15 +844,17 @@
    "huong": "SHORT",
    "gia_vao": 1600.91,
    "kl": 0.1,
-   "sl": 1625.91,
+   "sl": 1600.91,
    "sl_goc": 1625.91,
    "tp1": 1575.91,
    "tp2": 1550.91,
-   "da_tp1": false,
-   "con_lai": 1.0,
-   "lai_lo": 0.0,
-   "phi": 0.0800455,
-   "dien_bien": [],
+   "da_tp1": true,
+   "con_lai": 0.5,
+   "lai_lo": 1.25,
+   "phi": 0.11944325,
+   "dien_bien": [
+    "TP1"
+   ],
    "coin": "ETHUSDT",
    "vao_luc": "2026-12-04 09:15",
    "khung_gio": "",
@@ -862,8 +864,9 @@
    "canh_bao": "Râu trên dài: bên bán từ chối giá, đừng long đuổi | Quét thanh khoản trên kháng cự 1603.23 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
    "id": 47,
    "t_vao": 1796350500000,
-   "t_kiem_tra": 1796359500000,
-   "da_vao": ""
+   "t_kiem_tra": 1796360400000,
+   "da_vao": "",
+   "da_bao_tp1": true
   }
  ],
  "offset": 21296839,
