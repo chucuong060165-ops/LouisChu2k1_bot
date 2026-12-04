@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796350500000,
-  "BTCUSDT_nen": 1796350500000,
+  "ETHUSDT_nen": 1796351400000,
+  "BTCUSDT_nen": 1796351400000,
   "ETHUSDT_fake": 1796347800000,
   "BTCUSDT_fake": 1796247900000,
   "BTCUSDT_SHORT": 1796275800000,
@@ -862,7 +862,7 @@
    "canh_bao": "Râu trên dài: bên bán từ chối giá, đừng long đuổi | Quét thanh khoản trên kháng cự 1603.23 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
    "id": 47,
    "t_vao": 1796350500000,
-   "t_kiem_tra": 1796351400000,
+   "t_kiem_tra": 1796352300000,
    "da_vao": ""
   }
  ],
