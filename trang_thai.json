@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796560200000,
-  "BTCUSDT_nen": 1796560200000,
+  "ETHUSDT_nen": 1796561100000,
+  "BTCUSDT_nen": 1796561100000,
   "ETHUSDT_fake": 1796526000000,
   "BTCUSDT_fake": 1796526000000,
   "BTCUSDT_SHORT": 1796533200000,
@@ -862,7 +862,7 @@
  "dom_bao_sap": 1796043674.993105,
  "keo_mo": [],
  "offset": 21296839,
- "hoc_tuan": "2026-11-29",
+ "hoc_tuan": "2026-12-06",
  "dom_bao_hut": 1796130503.114611,
  "id_tiep": 51
 }
