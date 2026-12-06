@@ -16,19 +16,39 @@
  "da_chao": true,
  "lich_tin": [
   [
-   "2026-12-04 20:30",
-   "Average Hourly Earnings m/m"
+   "2026-12-10 02:00",
+   "Federal Funds Rate"
   ],
   [
-   "2026-12-04 20:30",
-   "Non-Farm Employment Change"
+   "2026-12-10 02:00",
+   "FOMC Economic Projections"
   ],
   [
-   "2026-12-04 20:30",
-   "Unemployment Rate"
+   "2026-12-10 02:00",
+   "FOMC Statement"
+  ],
+  [
+   "2026-12-10 02:30",
+   "FOMC Press Conference"
+  ],
+  [
+   "2026-12-10 20:30",
+   "Core CPI m/m"
+  ],
+  [
+   "2026-12-10 20:30",
+   "Core CPI y/y"
+  ],
+  [
+   "2026-12-10 20:30",
+   "CPI m/m"
+  ],
+  [
+   "2026-12-10 20:30",
+   "CPI y/y"
   ]
  ],
- "lich_tin_luc": "2026-12-06T12:04:17.199117+07:00",
+ "lich_tin_luc": "2026-12-06T18:04:19.606241+07:00",
  "da_nhac": {
   "24|2026-12-04 20:30|Average Hourly Earnings m/m": "2026-12-03T20:31:03.579635+07:00",
   "24|2026-12-04 20:30|Non-Farm Employment Change": "2026-12-03T20:31:03.579635+07:00",
