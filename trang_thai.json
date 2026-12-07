@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796648400000,
-  "BTCUSDT_nen": 1796648400000,
+  "ETHUSDT_nen": 1796649300000,
+  "BTCUSDT_nen": 1796649300000,
   "ETHUSDT_fake": 1796596200000,
   "BTCUSDT_fake": 1796596200000,
   "BTCUSDT_SHORT": 1796646600000,
@@ -883,7 +883,7 @@
    "canh_bao": "Quét thanh khoản trên kháng cự 47102.07 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap)",
    "id": 53,
    "t_vao": 1796647500000,
-   "t_kiem_tra": 1796649300000,
+   "t_kiem_tra": 1796650200000,
    "da_vao": ""
   }
  ],
