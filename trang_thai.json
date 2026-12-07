@@ -1,15 +1,15 @@
 {
  "ngay": "2026-12-07",
  "thua": 0,
- "keo_da_bao": 0,
+ "keo_da_bao": 1,
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796609700000,
-  "BTCUSDT_nen": 1796609700000,
+  "ETHUSDT_nen": 1796610600000,
+  "BTCUSDT_nen": 1796610600000,
   "ETHUSDT_fake": 1796596200000,
   "BTCUSDT_fake": 1796596200000,
-  "BTCUSDT_SHORT": 1796533200000,
+  "BTCUSDT_SHORT": 1796610600000,
   "ETHUSDT_SHORT": 1796423400000,
   "ETHUSDT_LONG": 1793871000000
  },
@@ -860,9 +860,35 @@
   ]
  ],
  "dom_bao_sap": 1796043674.993105,
- "keo_mo": [],
+ "keo_mo": [
+  {
+   "huong": "SHORT",
+   "gia_vao": 46999.27,
+   "kl": 0.0041,
+   "sl": 47599.27,
+   "sl_goc": 47599.27,
+   "tp1": 46399.27,
+   "tp2": 45799.27,
+   "da_tp1": false,
+   "con_lai": 1.0,
+   "lai_lo": 0.0,
+   "phi": 0.09634850350000002,
+   "dien_bien": [],
+   "coin": "BTCUSDT",
+   "vao_luc": "2026-12-07 09:45",
+   "khung_gio": "",
+   "bias_d1": "GIẢM",
+   "so_xac_nhan": 2,
+   "ethbtc": "",
+   "canh_bao": "Râu dưới dài: bên mua đỡ giá, đừng short đuổi | Quét thanh khoản trên kháng cự 47102.07 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap)",
+   "id": 52,
+   "t_vao": 1796611500000,
+   "t_kiem_tra": 1796611500000,
+   "da_vao": ""
+  }
+ ],
  "offset": 21296839,
  "hoc_tuan": "2026-12-06",
  "dom_bao_hut": 1796130503.114611,
- "id_tiep": 51
+ "id_tiep": 52
 }
