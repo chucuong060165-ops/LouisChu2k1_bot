@@ -1,16 +1,16 @@
 {
  "ngay": "2026-12-09",
  "thua": 0,
- "keo_da_bao": 0,
+ "keo_da_bao": 1,
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796785200000,
-  "BTCUSDT_nen": 1796785200000,
+  "ETHUSDT_nen": 1796786100000,
+  "BTCUSDT_nen": 1796786100000,
   "ETHUSDT_fake": 1796762700000,
   "BTCUSDT_fake": 1796748300000,
   "BTCUSDT_SHORT": 1796722200000,
-  "ETHUSDT_SHORT": 1796423400000,
+  "ETHUSDT_SHORT": 1796786100000,
   "ETHUSDT_LONG": 1793871000000
  },
  "da_chao": true,
@@ -62,10 +62,6 @@
   "24|2026-12-10 02:30|FOMC Press Conference": "2026-12-09T02:31:02.465145+07:00"
  },
  "dom": [
-  [
-   "2026-12-01T15:48:21.400780+07:00",
-   58.679
-  ],
   [
    "2026-12-01T16:44:21.698184+07:00",
    58.742
@@ -861,12 +857,42 @@
   [
    "2026-12-09T09:34:19.558276+07:00",
    54.38
+  ],
+  [
+   "2026-12-09T10:30:55.991309+07:00",
+   54.304
   ]
  ],
  "dom_bao_sap": 1796043674.993105,
- "keo_mo": [],
+ "keo_mo": [
+  {
+   "huong": "SHORT",
+   "gia_vao": 1404.94,
+   "kl": 0.1,
+   "sl": 1429.94,
+   "sl_goc": 1429.94,
+   "tp1": 1379.94,
+   "tp2": 1354.94,
+   "da_tp1": false,
+   "con_lai": 1.0,
+   "lai_lo": 0.0,
+   "phi": 0.070247,
+   "dien_bien": [],
+   "coin": "ETHUSDT",
+   "vao_luc": "2026-12-09 10:30",
+   "khung_gio": "",
+   "bias_d1": "GIẢM",
+   "so_xac_nhan": 2,
+   "ethbtc": "TĂNG",
+   "canh_bao": "Quét thanh khoản trên kháng cự 1407.01 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
+   "id": 57,
+   "t_vao": 1796787000000,
+   "t_kiem_tra": 1796787000000,
+   "da_vao": ""
+  }
+ ],
  "offset": 21296839,
  "hoc_tuan": "2026-12-06",
  "dom_bao_hut": 1796130503.114611,
- "id_tiep": 56
+ "id_tiep": 57
 }
