@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1796903100000,
-  "BTCUSDT_nen": 1796903100000,
+  "ETHUSDT_nen": 1796904000000,
+  "BTCUSDT_nen": 1796904000000,
   "ETHUSDT_fake": 1796842800000,
   "BTCUSDT_fake": 1796849100000,
   "BTCUSDT_SHORT": 1796892300000,
@@ -897,7 +897,7 @@
    "canh_bao": "Quét thanh khoản trên kháng cự 1485.15 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Đang trong khung giờ hay fake: Mở phiên Âu (hay phá vỡ giả) — chờ thêm 1 nến M15 xác nhận hoặc giảm nửa khối lượng | ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
    "id": 59,
    "t_vao": 1796889600000,
-   "t_kiem_tra": 1796904000000,
+   "t_kiem_tra": 1796904900000,
    "da_vao": "",
    "da_bao_tp1": true
   }
