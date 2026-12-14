@@ -1,15 +1,15 @@
 {
  "ngay": "2026-12-14",
  "thua": 0,
- "keo_da_bao": 0,
+ "keo_da_bao": 1,
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797217200000,
-  "BTCUSDT_nen": 1797217200000,
+  "ETHUSDT_nen": 1797218100000,
+  "BTCUSDT_nen": 1797218100000,
   "ETHUSDT_fake": 1797185700000,
   "BTCUSDT_fake": 1797198300000,
-  "BTCUSDT_SHORT": 1797080400000,
+  "BTCUSDT_SHORT": 1797218100000,
   "ETHUSDT_SHORT": 1797062400000,
   "ETHUSDT_LONG": 1793871000000
  },
@@ -854,9 +854,35 @@
   ]
  ],
  "dom_bao_sap": 1796043674.993105,
- "keo_mo": [],
+ "keo_mo": [
+  {
+   "huong": "SHORT",
+   "gia_vao": 47324.37,
+   "kl": 0.0041,
+   "sl": 47924.37,
+   "sl_goc": 47924.37,
+   "tp1": 46724.37,
+   "tp2": 46124.37,
+   "da_tp1": false,
+   "con_lai": 1.0,
+   "lai_lo": 0.0,
+   "phi": 0.09701495850000003,
+   "dien_bien": [],
+   "coin": "BTCUSDT",
+   "vao_luc": "2026-12-14 10:30",
+   "khung_gio": "",
+   "bias_d1": "GIẢM",
+   "so_xac_nhan": 3,
+   "ethbtc": "",
+   "canh_bao": "",
+   "id": 65,
+   "t_vao": 1797219000000,
+   "t_kiem_tra": 1797219000000,
+   "da_vao": ""
+  }
+ ],
  "offset": 21296839,
  "hoc_tuan": "2026-12-13",
  "dom_bao_hut": 1796130503.114611,
- "id_tiep": 64
+ "id_tiep": 65
 }
