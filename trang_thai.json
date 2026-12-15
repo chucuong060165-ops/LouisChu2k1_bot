@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 2,
  "da_bao": {
-  "ETHUSDT_nen": 1797370200000,
-  "BTCUSDT_nen": 1797370200000,
+  "ETHUSDT_nen": 1797371100000,
+  "BTCUSDT_nen": 1797371100000,
   "ETHUSDT_fake": 1797357600000,
   "BTCUSDT_fake": 1797353100000,
   "BTCUSDT_SHORT": 1797351300000,
@@ -883,7 +883,7 @@
    "canh_bao": "ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
    "id": 69,
    "t_vao": 1797364800000,
-   "t_kiem_tra": 1797371100000,
+   "t_kiem_tra": 1797372000000,
    "da_vao": ""
   }
  ],
