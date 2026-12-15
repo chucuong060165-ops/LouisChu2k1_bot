@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797323400000,
-  "BTCUSDT_nen": 1797323400000,
+  "ETHUSDT_nen": 1797324300000,
+  "BTCUSDT_nen": 1797324300000,
   "ETHUSDT_fake": 1797287400000,
   "BTCUSDT_fake": 1797282000000,
   "BTCUSDT_SHORT": 1797308100000,
@@ -859,34 +859,6 @@
  "keo_mo": [
   {
    "huong": "SHORT",
-   "gia_vao": 44741.34,
-   "kl": 0.0041,
-   "sl": 44741.34,
-   "sl_goc": 45341.34,
-   "tp1": 44141.34,
-   "tp2": 43541.34,
-   "da_tp1": true,
-   "con_lai": 0.5,
-   "lai_lo": 1.2300000000000002,
-   "phi": 0.1369646205,
-   "dien_bien": [
-    "TP1"
-   ],
-   "coin": "BTCUSDT",
-   "vao_luc": "2026-12-15 11:30",
-   "khung_gio": "",
-   "bias_d1": "GIẢM",
-   "so_xac_nhan": 2,
-   "ethbtc": "",
-   "canh_bao": "Râu trên dài: bên bán từ chối giá, đừng long đuổi | Quét thanh khoản trên kháng cự 45055.00 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap)",
-   "id": 66,
-   "t_vao": 1797309000000,
-   "t_kiem_tra": 1797324300000,
-   "da_vao": "",
-   "da_bao_tp1": true
-  },
-  {
-   "huong": "SHORT",
    "gia_vao": 1357.04,
    "kl": 0.1,
    "sl": 1382.04,
@@ -907,7 +879,7 @@
    "canh_bao": "Quét thanh khoản trên kháng cự 1366.64 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Đang trong khung giờ hay fake: Mở phiên Âu (hay phá vỡ giả) — chờ thêm 1 nến M15 xác nhận hoặc giảm nửa khối lượng | ETH/BTC H4 đang tăng — ETH đang khỏe hơn BTC, SHORT ETH dễ bị kéo ngược",
    "id": 67,
    "t_vao": 1797323400000,
-   "t_kiem_tra": 1797324300000,
+   "t_kiem_tra": 1797325200000,
    "da_vao": ""
   }
  ],
