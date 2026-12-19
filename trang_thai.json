@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797686100000,
-  "BTCUSDT_nen": 1797686100000,
+  "ETHUSDT_nen": 1797687000000,
+  "BTCUSDT_nen": 1797687000000,
   "ETHUSDT_fake": 1797630300000,
   "BTCUSDT_fake": 1797616800000,
   "BTCUSDT_SHORT": 1797668100000,
@@ -869,7 +869,7 @@
    "canh_bao": "Râu trên dài: bên bán từ chối giá, đừng long đuổi | Quét thanh khoản trên kháng cự 47331.21 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Đang trong khung giờ hay fake: Mở phiên Âu (hay phá vỡ giả) — chờ thêm 1 nến M15 xác nhận hoặc giảm nửa khối lượng",
    "id": 75,
    "t_vao": 1797669000000,
-   "t_kiem_tra": 1797687000000,
+   "t_kiem_tra": 1797687900000,
    "da_vao": ""
   }
  ],
