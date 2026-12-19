@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797679800000,
-  "BTCUSDT_nen": 1797679800000,
+  "ETHUSDT_nen": 1797680700000,
+  "BTCUSDT_nen": 1797680700000,
   "ETHUSDT_fake": 1797630300000,
   "BTCUSDT_fake": 1797616800000,
   "BTCUSDT_SHORT": 1797668100000,
@@ -48,10 +48,6 @@
   "1|2026-12-16 20:30|Retail Sales m/m": "2026-12-16T19:31:01.206800+07:00"
  },
  "dom": [
-  [
-   "2026-12-12T00:08:21.101223+07:00",
-   54.139
-  ],
   [
    "2026-12-12T01:04:21.044385+07:00",
    54.202
@@ -847,6 +843,10 @@
   [
    "2026-12-19T18:04:27.190122+07:00",
    53.364
+  ],
+  [
+   "2026-12-19T19:00:48.725435+07:00",
+   53.464
   ]
  ],
  "dom_bao_sap": 1796043674.993105,
@@ -873,7 +873,7 @@
    "canh_bao": "Râu trên dài: bên bán từ chối giá, đừng long đuổi | Quét thanh khoản trên kháng cự 47331.21 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Đang trong khung giờ hay fake: Mở phiên Âu (hay phá vỡ giả) — chờ thêm 1 nến M15 xác nhận hoặc giảm nửa khối lượng",
    "id": 75,
    "t_vao": 1797669000000,
-   "t_kiem_tra": 1797680700000,
+   "t_kiem_tra": 1797681600000,
    "da_vao": ""
   }
  ],
