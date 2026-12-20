@@ -1,14 +1,14 @@
 {
- "ngay": "2026-12-20",
+ "ngay": "2026-12-21",
  "thua": 0,
- "keo_da_bao": 1,
+ "keo_da_bao": 0,
  "da_bao_dung": false,
- "fake_hom_nay": 3,
+ "fake_hom_nay": 1,
  "da_bao": {
-  "ETHUSDT_nen": 1797784200000,
-  "BTCUSDT_nen": 1797784200000,
+  "ETHUSDT_nen": 1797785100000,
+  "BTCUSDT_nen": 1797785100000,
   "ETHUSDT_fake": 1797733800000,
-  "BTCUSDT_fake": 1797735600000,
+  "BTCUSDT_fake": 1797785100000,
   "BTCUSDT_SHORT": 1797714900000,
   "ETHUSDT_SHORT": 1797489900000,
   "ETHUSDT_LONG": 1793871000000
