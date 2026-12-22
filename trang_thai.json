@@ -5,8 +5,8 @@
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797948900000,
-  "BTCUSDT_nen": 1797948900000,
+  "ETHUSDT_nen": 1797949800000,
+  "BTCUSDT_nen": 1797949800000,
   "ETHUSDT_fake": 1797884100000,
   "BTCUSDT_fake": 1797885900000,
   "BTCUSDT_SHORT": 1797943500000,
@@ -863,7 +863,7 @@
    "canh_bao": "Quét thanh khoản trên kháng cự 45273.98 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Thủng 45273.98 nhưng volume chỉ 1.4×TB: phá vỡ yếu, dễ fake — chờ retest",
    "id": 77,
    "t_vao": 1797944400000,
-   "t_kiem_tra": 1797949800000,
+   "t_kiem_tra": 1797950700000,
    "da_vao": ""
   }
  ],
