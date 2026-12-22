@@ -1,15 +1,15 @@
 {
  "ngay": "2026-12-22",
  "thua": 0,
- "keo_da_bao": 0,
+ "keo_da_bao": 1,
  "da_bao_dung": false,
  "fake_hom_nay": 3,
  "da_bao": {
-  "ETHUSDT_nen": 1797942600000,
-  "BTCUSDT_nen": 1797942600000,
+  "ETHUSDT_nen": 1797943500000,
+  "BTCUSDT_nen": 1797943500000,
   "ETHUSDT_fake": 1797884100000,
   "BTCUSDT_fake": 1797885900000,
-  "BTCUSDT_SHORT": 1797714900000,
+  "BTCUSDT_SHORT": 1797943500000,
   "ETHUSDT_SHORT": 1797489900000,
   "ETHUSDT_LONG": 1793871000000
  },
@@ -838,9 +838,35 @@
   ]
  ],
  "dom_bao_sap": 1796043674.993105,
- "keo_mo": [],
+ "keo_mo": [
+  {
+   "huong": "SHORT",
+   "gia_vao": 45224.98,
+   "kl": 0.0041,
+   "sl": 45824.98,
+   "sl_goc": 45824.98,
+   "tp1": 44624.98,
+   "tp2": 44024.98,
+   "da_tp1": false,
+   "con_lai": 1.0,
+   "lai_lo": 0.0,
+   "phi": 0.09271120900000002,
+   "dien_bien": [],
+   "coin": "BTCUSDT",
+   "vao_luc": "2026-12-22 20:00",
+   "khung_gio": "",
+   "bias_d1": "GIẢM",
+   "so_xac_nhan": 3,
+   "ethbtc": "",
+   "canh_bao": "Quét thanh khoản trên kháng cự 45273.98 rồi đóng lại dưới: BẪY PHÁ VỠ LÊN (bull trap) | Thủng 45273.98 nhưng volume chỉ 1.4×TB: phá vỡ yếu, dễ fake — chờ retest",
+   "id": 77,
+   "t_vao": 1797944400000,
+   "t_kiem_tra": 1797944400000,
+   "da_vao": ""
+  }
+ ],
  "offset": 21296839,
  "hoc_tuan": "2026-12-20",
  "dom_bao_hut": 1796130503.114611,
- "id_tiep": 76
+ "id_tiep": 77
 }
